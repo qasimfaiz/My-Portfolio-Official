@@ -1,5 +1,5 @@
 import { HERO } from "../constants"
-import carlImg from '../assets/carl.jpg'
+import carlImg from '../assets/carl.png'
 import { motion } from 'framer-motion'
 const Hero = () => {
   return (
@@ -24,13 +24,19 @@ const Hero = () => {
     animate={{ opacity: 1, scale: 1}}
     transition={{duration: 1}}
      className="w-full md:w-1/2 lg:p-8">
-    <div className="flex justify-center">
-<motion.img
- initial={{ opacity: 0}}
- animate={{ opacity: 1}}
- transition={{duration: 1}}
- src={carlImg} width={500} height={500} alt=" Carl Frank" className="rounded-3xl" />
-    </div>
+   <div className="flex justify-center">
+  <motion.img
+    initial={{ opacity: 0 }}
+    animate={{ opacity: 1 }}
+    transition={{ duration: 1 }}
+    src={carlImg}
+    width={435}
+    height={435}
+    alt="Carl Frank"
+    className="rounded-full mt-6"
+  />
+</div>
+
     </motion.div>
    </section>
   )

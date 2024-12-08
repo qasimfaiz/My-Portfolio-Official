@@ -10,7 +10,8 @@ const Footer = () => {
             initial={{ opacity: 0}}
             whileInView={{opacity: 1}}
             transition={{ duration: 0.5}} 
-            src={logo} width={200} className="my-20" />
+            src={logo} width={200} className="my-6
+            " />
         </div>
         <div className="flex items-center justify-center gap-8">
             {SOCIAL_MEDIA_LINKS.map((link, index) => (

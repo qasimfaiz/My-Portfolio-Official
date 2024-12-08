@@ -32,7 +32,7 @@ const Navbar = () => {
                 <div className="mx-auto hidden max-w-2xl items-center justify-center rounded-lg border border-stone-50/30 bg-black/20 py-3 backdrop-blur-lg lg:flex">
                     <div className="flex items-center justify-between gap-6">
                         <a href="#">
-                            <img src={logo} alt="logo" width={150} className='pr-5' />
+                            <img src={logo} alt="logo" width={150} className='pr-5 -ml-5' />
                         </a>
                     </div>
                     <div>
